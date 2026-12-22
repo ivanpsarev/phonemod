@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="yenphone"
+version="1.0.0"
+displayName="YenPhone"
+description='''
+Смартфон для Minecraft 1.20.1 Forge: банк (йены ¥), контакты и номера +23, СМС, форум, камера и заметки.
+'''
+
+[[dependencies.yenphone]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.yenphone]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
